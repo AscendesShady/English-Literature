@@ -116,10 +116,9 @@ html[data-android-app] .scene-copy>p{font-size:16px;line-height:1.75}
   .reader-panel{flex:1}
   #panel-story:not([hidden]){display:flex;flex-direction:column;overflow:hidden;padding:0}
   #panel-story .narration-feedback{padding-inline:var(--reader-gutter)}
-  #scene-feed{display:block;position:relative;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;overflow-anchor:none;scroll-snap-type:y proximity;touch-action:pan-y pinch-zoom;padding-inline:var(--reader-gutter)}
-  .feed-card{max-width:36rem;margin-inline:auto;padding-bottom:24px;scroll-snap-align:start}
-  .feed-card+.feed-card{padding-top:16px;border-top:1px solid var(--line)}
-  .feed-card:last-child{min-height:100%;padding-bottom:max(24px,env(safe-area-inset-bottom))}
+  #scene-feed{display:block;position:relative;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;overflow-anchor:none;scroll-snap-type:y mandatory;touch-action:pan-y pinch-zoom;padding-inline:var(--reader-gutter)}
+  /* Reserve a screen for each scene and let longer passages expand the card. */
+  .feed-card{min-height:100%;max-width:36rem;margin-inline:auto;padding-bottom:max(24px,env(safe-area-inset-bottom));scroll-snap-align:start;scroll-snap-stop:always}
   .feed-card .scene-art{aspect-ratio:auto;margin-bottom:16px}
   .feed-card .scene-art svg{height:auto}
   .feed-card h3{font-size:clamp(1.5rem,5.5vw,1.875rem);line-height:1.2;margin:6px 0 8px;overflow-wrap:anywhere}
