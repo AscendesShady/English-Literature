@@ -17,14 +17,14 @@ self.PAINTED_ART = {
     },
     "pride-and-prejudice": {
       "Elizabeth Bennet": {
-        "description": "Expressive dark eyes and a light, pleasing figure. Hair colour and exact height are artistic choices.",
+        "description": "Expressive dark eyes and a light, pleasing figure.",
         "anchors": [
           "beautiful expression of her dark eyes",
           "light and pleasing"
         ]
       },
       "Mr. Darcy": {
-        "description": "Tall, handsome and dignified. No numeric height is supplied in this description.",
+        "description": "Tall, handsome and dignified.",
         "anchors": [
           "fine, tall person",
           "handsome features"
@@ -33,7 +33,7 @@ self.PAINTED_ART = {
     },
     "jane-eyre": {
       "Rochester": {
-        "description": "Broad dark eyebrows, black hair across a square forehead, strong features and an olive complexion; mature, rugged rather than a conventionally handsome young romantic lead. Later injury changes his sight and hand.",
+        "description": "Broad dark eyebrows, black hair across a square forehead, strong features and an olive complexion; mature and rugged rather than conventionally handsome. A later injury affects his sight and hand.",
         "anchors": [
           "broad and jetty eyebrows",
           "black hair",
@@ -41,7 +41,7 @@ self.PAINTED_ART = {
         ]
       },
       "Jane Eyre": {
-        "description": "Small, plain young woman, not a statuesque glamour model; child in the school episodes and adult in the governess episodes. Dress is restrained and practical. Eye and hair colours here are artistic choices.",
+        "description": "A small, plain young woman in restrained, practical dress; a child at school and an adult as a governess.",
         "anchors": [
           "quiet little figure"
         ]
@@ -59,7 +59,7 @@ self.PAINTED_ART = {
     },
     "dracula": {
       "Count Dracula": {
-        "description": "At the castle introduction, a tall old man dressed all in black with a long white moustache, a strongly aquiline nose and heavy eyebrows. His appearance becomes younger later; do not hold the old moustache fixed through every scene.",
+        "description": "At the castle, a tall old man dressed all in black, with a long white moustache, a strongly aquiline nose and heavy eyebrows. He grows younger-looking as the story goes on.",
         "anchors": [
           "tall old man",
           "long white moustache",
@@ -69,7 +69,7 @@ self.PAINTED_ART = {
     },
     "treasure-island": {
       "Long John Silver": {
-        "description": "Very tall and strong, broad pale smiling face. Left leg amputated near the hip; a crutch under his left shoulder. Do not replace this with a wooden peg leg.",
+        "description": "Very tall and strong, with a broad, pale, smiling face. His left leg is gone near the hip, and he uses a crutch under his left shoulder.",
         "anchors": [
           "His left leg was cut off close by the hip",
           "very tall and strong",
@@ -79,7 +79,7 @@ self.PAINTED_ART = {
     },
     "the-invisible-man": {
       "Griffin": {
-        "description": "When concealed, white facial bandages, blue glasses, gloves and dark-brown velvet jacket. Before invisibility, about six feet tall and broad, nearly albino with a pink-and-white face and red eyes. When undressed after transformation, body genuinely invisible, not a translucent visible ghost.",
+        "description": "When hidden, he wears white facial bandages, blue glasses, gloves and a dark-brown velvet jacket. Before his experiment he was about six feet tall and broad, nearly albino, with a pink-and-white face and red eyes. Undressed after the change, he is completely invisible.",
         "anchors": [
           "blue glasses",
           "white bandage",
@@ -104,14 +104,14 @@ self.PAINTED_ART = {
     },
     "arms-and-the-man": {
       "Bluntschli": {
-        "description": "Thirty-four, middling stature, strong neck and shoulders, roundish head, short crisp bronze curls, clear quick blue eyes.",
+        "description": "Thirty-four, of middling height, with a strong neck and shoulders, a roundish head, short crisp bronze curls and clear, quick blue eyes.",
         "anchors": [
           "short crisp bronze curls",
           "clear quick blue eyes"
         ]
       },
       "Raina": {
-        "description": "Bulgarian woman aged twenty-three, rather than the seventeen-year-old Bluntschli assumes.",
+        "description": "A Bulgarian woman of twenty-three, older than the seventeen Bluntschli assumes.",
         "anchors": [
           "woman of twenty-three"
         ]
@@ -124,21 +124,21 @@ self.PAINTED_ART = {
         ]
       },
       "Sergius": {
-        "description": "Tall romantically handsome cavalry officer, moustache, theatrical grace. Distinct from practical Bluntschli.",
+        "description": "A tall, romantically handsome cavalry officer with a moustache and theatrical grace.",
         "anchors": [
           "tall, romantically handsome",
           "twirl his moustache"
         ]
       },
       "Louka": {
-        "description": "Proud young woman in Bulgarian peasant dress with double apron, distinct from Raina. Unspecified exact colouring artistic.",
+        "description": "A proud young woman in Bulgarian peasant dress with a double apron.",
         "anchors": [
           "pretty Bulgarian peasant dress",
           "double apron"
         ]
       },
       "Nicola": {
-        "description": "Middle-aged practical man-servant, distinct from the two soldiers. Unspecified exact colouring artistic.",
+        "description": "A practical, middle-aged manservant.",
         "anchors": [
           "middle-aged man",
           "cool temperament"
@@ -164,7 +164,7 @@ self.PAINTED_ART = {
     },
     "the-pickwick-papers": {
       "Pickwick": {
-        "description": "Bald head and circular spectacles; keep these recognisable throughout his travels.",
+        "description": "A bald head and circular spectacles.",
         "anchors": [
           "bald head, and circular spectacles"
         ]
@@ -172,28 +172,28 @@ self.PAINTED_ART = {
     },
     "of-human-bondage": {
       "Philip Carey": {
-        "description": "Begins as a nine-year-old orphan and grows into an adult. Has a club foot; portray disability naturally, without adding a missing leg or using deformity as a marker of villainy.",
+        "description": "Begins as a nine-year-old orphan and grows into an adult. He has a club foot.",
         "anchors": [
           "nine years old",
           "club-foot"
         ]
       },
       "Mildred": {
-        "description": "Tall thin adult waitress with small regular features, blue eyes, broad low brow, elaborately arranged Alexandra fringe and pale thin lips. Natural pallor, not an alien green complexion or moral caricature.",
+        "description": "A tall, thin waitress with small regular features, blue eyes, a broad low brow, an elaborately arranged fringe, pale thin lips and a natural pallor.",
         "anchors": [
           "blue eyes",
           "Alexandra fringe"
         ]
       },
       "Athelny": {
-        "description": "Blue-eyed father with small pointed grey beard, partly bald, remaining fine curly hair worn long. Naturally prominent nose without caricature.",
+        "description": "A blue-eyed father with a small pointed grey beard, partly bald, his remaining fine curly hair worn long.",
         "anchors": [
           "small beard, pointed and gray",
           "rather bald"
         ]
       },
       "Sally": {
-        "description": "Mid-teen in early household scenes, initially bright-brown hair in two plaits, pleasant grey eyes, broad forehead and rosy cheeks. Grows into young adult before courtship; later text calls eyes blue and describes golden hair, so blue-grey eyes and brown-gold palette remain consistent.",
+        "description": "In her mid-teens at first, with bright-brown hair in two plaits, pleasant grey eyes, a broad forehead and rosy cheeks; she grows into a young woman.",
         "anchors": [
           "two plaits of bright brown hair",
           "frank blue eyes"
@@ -202,21 +202,21 @@ self.PAINTED_ART = {
     },
     "kim": {
       "Kim": {
-        "description": "Child of Irish parents growing up in India, with deeply sun-darkened skin. Do not confuse ancestry with a fixed pale complexion or change his skin when he enters a British school.",
+        "description": "A child of Irish parents growing up in India, with deeply sun-darkened skin.",
         "anchors": [
           "burned black",
           "Kim was white"
         ]
       },
       "The lama": {
-        "description": "An elderly Tibetan Buddhist lama and pilgrim. Tibetan, not a Hindu priest; keep Buddhist robes and pilgrimage materials coherent.",
+        "description": "An elderly Tibetan Buddhist lama on a pilgrimage, in Buddhist robes.",
         "anchors": [
           "Bhotiya [Tibetan]",
           "a lama"
         ]
       },
       "Mahbub Ali": {
-        "description": "Big burly older Afghan horse trader, beard dyed reddish with lime to cover grey hair. Respectful human portrait, no exaggerated ethnic anatomy.",
+        "description": "A big, burly older Afghan horse trader whose beard is dyed reddish with lime to hide the grey.",
         "anchors": [
           "big burly Afghan",
           "his beard dyed scarlet with lime"
@@ -235,7 +235,7 @@ self.PAINTED_ART = {
     },
     "the-mill-on-the-floss": {
       "Maggie Tulliver": {
-        "description": "Long black hair, dark eyes and a brown complexion. Her English family contrasts her appearance with their fairer relatives; do not invent a different ethnicity from that contrast. Ages from a child into a young woman.",
+        "description": "Long black hair, dark eyes and a brown complexion, which her family contrasts with their fairer relatives. She grows from a child into a young woman.",
         "anchors": [
           "long black hair",
           "dark eyes",
@@ -244,7 +244,7 @@ self.PAINTED_ART = {
         ]
       },
       "Philip Wakem": {
-        "description": "A spinal curvature/hump is explicit in the narration. Depict respectfully with a distinct thoughtful face, never a grotesque villain or an invented disease diagnosis. Child in school-era scenes, adult during later meetings with Maggie.",
+        "description": "Has a curved spine and a thoughtful face; a boy at school and a young man in his later meetings with Maggie.",
         "anchors": [
           "the deformity of Philip’s spine",
           "noticing the hump"
@@ -263,13 +263,13 @@ self.PAINTED_ART = {
     },
     "the-odyssey": {
       "Athena": {
-        "description": "Grey-eyed goddess; disguises herself as a human adviser in some episodes. Divine identity does not require wings.",
+        "description": "The grey-eyed goddess, who sometimes disguises herself as a human adviser.",
         "anchors": [
           "grey-eyed Athene"
         ]
       },
       "Odysseus": {
-        "description": "Athena gives him deep curling locks in scenes of restored splendour. Other scenes require a battered traveller or an aged beggar disguise, rather than permanent kingly armour.",
+        "description": "Sometimes a battered traveller or an old beggar in disguise; when Athena restores his splendour, he has deep curling locks.",
         "anchors": [
           "deep curling locks",
           "hyacinth flower"
@@ -278,7 +278,7 @@ self.PAINTED_ART = {
     },
     "the-metamorphosis": {
       "Gregor": {
-        "description": "After the opening transformation, a large brown, segmented vermin with armour-like back and many thin legs. Exact zoological species is unspecified; do not assert that Kafka defines him as a cockroach.",
+        "description": "After his transformation, a large brown, segmented insect-like creature with an armoured back and many thin legs. Kafka never names the species.",
         "anchors": [
           "armour-like back",
           "brown belly",
@@ -286,13 +286,13 @@ self.PAINTED_ART = {
         ]
       },
       "Grete": {
-        "description": "Seventeen during the household crisis and still youthful at the ending. Modestly dressed; no sudden multi-decade aging or portrayal as Gregor wife.",
+        "description": "Gregor's sister, seventeen during the family crisis and still young at the end.",
         "anchors": [
           "She was still a child of seventeen"
         ]
       },
       "The father": {
-        "description": "After returning to work he wears a blue bank-service uniform with gold buttons, a high stiff collar, double chin and bushy eyebrows. Do not make him a military officer or confuse him with the chief clerk.",
+        "description": "After returning to work he wears a blue bank-messenger uniform with gold buttons and a high stiff collar; he has a double chin and bushy eyebrows.",
         "anchors": [
           "a smart blue uniform with gold buttons",
           "his strong double-chin emerged",
@@ -302,7 +302,7 @@ self.PAINTED_ART = {
     },
     "a-midsummer-night-s-dream": {
       "Hermia": {
-        "description": "Noticeably shorter than Helena; their height contrast matters to their quarrel. Exact measurements are not given.",
+        "description": "Noticeably shorter than Helena, a difference that fuels their quarrel.",
         "anchors": [
           "dwarfish and so low"
         ]
@@ -316,7 +316,7 @@ self.PAINTED_ART = {
     },
     "sultana-s-dream": {
       "The Queen": {
-        "description": "About forty-three in the present dream: inherited the throne at thirteen thirty years earlier. A mature ruler supporting scientific education; complexion, hair, sari colour and royal costume are artistic interpretations.",
+        "description": "About forty-three: she inherited the throne at thirteen, thirty years earlier. A mature ruler who champions scientific education.",
         "anchors": [
           "Thirty years ago",
           "Queen was thirteen years old"
@@ -325,7 +325,7 @@ self.PAINTED_ART = {
     },
     "othello": {
       "Othello": {
-        "description": "A Black Moor and experienced general serving Venice, older than his young wife. Specific modern ancestry and numerical height are not stated by the play. Dignified human depiction, not the animal caricatures used by his enemies.",
+        "description": "A Black Moor and an experienced general serving Venice, older than his young wife.",
         "anchors": [
           "Haply, for I am black",
           "a noble Moor"
@@ -334,7 +334,7 @@ self.PAINTED_ART = {
     },
     "wuthering-heights": {
       "Heathcliff": {
-        "description": "Dark complexion; his childhood origins are uncertain. Lockwood compares his appearance using a racialised period label, which does not prove an ethnic identity. Child in the early recollection, powerful gentleman later.",
+        "description": "A dark complexion and uncertain origins; a foundling child at first, later a powerful gentleman.",
         "anchors": [
           "dark-skinned gipsy in aspect"
         ]
@@ -365,7 +365,7 @@ self.PAINTED_ART = {
     },
     "oliver-twist": {
       "Fagin": {
-        "description": "An older man with matted red hair, initially in a worn flannel gown. Avoid exaggerating Jewish identity into a caricature of facial anatomy.",
+        "description": "An older man with matted red hair, first seen in a worn flannel gown.",
         "anchors": [
           "matted red hair",
           "greasy flannel gown"
@@ -379,14 +379,14 @@ self.PAINTED_ART = {
         ]
       },
       "Oliver": {
-        "description": "At nine a pale, thin, small-statured child, with a resilient spirit. He remains a boy through the main story, not a teen/adult recast at adoption. Health and clothing can improve without a different identity.",
+        "description": "At nine, a pale, thin, small child with a resilient spirit. He stays a boy through the main story.",
         "anchors": [
           "ninth birthday found him a pale thin child",
           "somewhat diminutive in stature"
         ]
       },
       "Mr. Brownlow": {
-        "description": "Older gentleman introduced with a powdered head and gold spectacles, bottle-green coat with black velvet collar and white trousers. Distinct from red-haired Fagin and stocky younger Sikes.",
+        "description": "An older gentleman with a powdered head and gold spectacles, in a bottle-green coat with a black velvet collar and white trousers.",
         "anchors": [
           "powdered head and gold spectacles",
           "bottle-green coat with a black velvet collar"
@@ -395,7 +395,7 @@ self.PAINTED_ART = {
     },
     "emma": {
       "Harriet Smith": {
-        "description": "Short, plump and fair, with blue eyes and light hair. Distinct from Emma and the taller elegant Jane Fairfax.",
+        "description": "Short, plump and fair, with blue eyes and light hair.",
         "anchors": [
           "short, plump, and fair",
           "blue eyes, light hair"
@@ -409,7 +409,7 @@ self.PAINTED_ART = {
         ]
       },
       "Mr. Knightley": {
-        "description": "About thirty-seven or thirty-eight, a mature family friend. Keep his face and age consistent and distinct from younger Frank Churchill. Hair colour is an artistic interpretation.",
+        "description": "About thirty-seven or thirty-eight, a mature family friend, older than Frank Churchill.",
         "anchors": [
           "about seven or eight-and-thirty"
         ]
@@ -417,7 +417,7 @@ self.PAINTED_ART = {
     },
     "northanger-abbey": {
       "Catherine Morland": {
-        "description": "Seventeen during the Bath journey. Childhood description has a thin awkward figure, sallow complexion and dark lank hair; by her teens her figure and complexion have improved. Do not freeze the childhood description over the adult scenes.",
+        "description": "Seventeen at the time of the Bath journey. As a child she was thin and awkward, with a sallow complexion and dark lank hair; by her teens her looks have improved.",
         "anchors": [
           "dark lank hair",
           "age of seventeen"
@@ -432,7 +432,7 @@ self.PAINTED_ART = {
         ]
       },
       "Fanny Price": {
-        "description": "Ten and small for her age on first arriving at Mansfield, shy rather than a glamorous adult. Grows into a young woman before the Crawfords and proposal episodes.",
+        "description": "Ten and small for her age when she arrives at Mansfield, shy and quiet; she grows into a young woman.",
         "anchors": [
           "Fanny Price was at this time just ten years old",
           "She was small of her age"
@@ -441,7 +441,7 @@ self.PAINTED_ART = {
     },
     "the-rape-of-the-lock": {
       "Belinda": {
-        "description": "Two curling locks hanging behind her neck and a sparkling cross at her breast, in an elaborate early eighteenth-century gown. One lock is cut; do not depict her as losing all her hair.",
+        "description": "Two curling locks hang behind her neck, and a sparkling cross rests at her breast; she wears an elaborate early eighteenth-century gown. One of the locks is cut.",
         "anchors": [
           "Nourished two locks",
           "a sparkling Cross"
@@ -459,13 +459,13 @@ self.PAINTED_ART = {
     },
     "the-mayor-of-casterbridge": {
       "Elizabeth-Jane": {
-        "description": "Light-brown hair; the contrast with the expected black hair is part of Henchard’s uncertainty over her identity.",
+        "description": "Light-brown hair, a detail that feeds Henchard's doubts about who she really is.",
         "anchors": [
           "brown—rather light than dark"
         ]
       },
       "Michael Henchard": {
-        "description": "Fine figure, swarthy complexion and stern aspect in the opening, a young married man then an older prosperous mayor years later. The complexion word supplies no modern ethnic label.",
+        "description": "A fine figure with a swarthy complexion and a stern look; a young married man at first, a prosperous mayor years later.",
         "anchors": [
           "fine figure, swarthy, and stern in aspect"
         ]
@@ -473,14 +473,14 @@ self.PAINTED_ART = {
     },
     "silas-marner": {
       "Silas Marner": {
-        "description": "Large brown eyes, initially short-sighted, and increasingly bent shoulders; white hair in the later scenes after sixteen years have passed.",
+        "description": "Large brown eyes, short-sighted at first, and increasingly bent shoulders; his hair is white sixteen years later.",
         "anchors": [
           "large brown eyes",
           "bent shoulders and white hair"
         ]
       },
       "Eppie": {
-        "description": "Golden-haired child who grows into a young woman over the narrative; keep her recognisable while changing age appropriately.",
+        "description": "A golden-haired child who grows into a young woman.",
         "anchors": [
           "hair looked like the dash of gold"
         ]
@@ -502,7 +502,7 @@ self.PAINTED_ART = {
         ]
       },
       "The Time Traveller": {
-        "description": "Grey eyes and usually pale face, flushed and animated during the opening dinner explanation. Victorian inventor rather than a copied actor; no unsupported numeric age or height.",
+        "description": "Grey eyes and a usually pale face, flushed and animated as he explains his invention over dinner.",
         "anchors": [
           "His grey eyes shone and twinkled",
           "his usually pale face was flushed"
@@ -519,7 +519,7 @@ self.PAINTED_ART = {
     },
     "the-gift-of-the-magi": {
       "Della": {
-        "description": "Initially brown hair falling below her knees. After selling it, small close curls; this change must carry through the remaining cards.",
+        "description": "Brown hair that falls below her knees; after she sells it, her hair is cut into small, close curls.",
         "anchors": [
           "cascade of brown waters",
           "below her knee",
@@ -527,7 +527,7 @@ self.PAINTED_ART = {
         ]
       },
       "Jim": {
-        "description": "Twenty-two, thin and serious, needing a new overcoat and without gloves. His age differs from the middle-aged literary husbands elsewhere; hair/eye design remains artistic.",
+        "description": "Twenty-two, thin and serious, in need of a new overcoat and without gloves.",
         "anchors": [
           "He looked thin and very serious",
           "he was only twenty-two"
@@ -536,13 +536,13 @@ self.PAINTED_ART = {
     },
     "the-jungle-book": {
       "Baloo": {
-        "description": "Large old brown bear, depicted as an animal with brown fur.",
+        "description": "A large old brown bear.",
         "anchors": [
           "Baloo, the sleepy brown bear"
         ]
       },
       "Bagheera": {
-        "description": "Black panther, inky black with markings visible in some light; feline anatomy, not a person in a black costume.",
+        "description": "A black panther, inky black, with markings that show in some light.",
         "anchors": [
           "Bagheera the Black Panther, inky black all over"
         ]
@@ -554,21 +554,21 @@ self.PAINTED_ART = {
         ]
       },
       "Kaa": {
-        "description": "Rock python, about thirty feet long, blunt-nosed head and a newly shed patterned skin; not a green cartoon cobra.",
+        "description": "A rock python about thirty feet long, with a blunt-nosed head and a freshly shed, patterned skin.",
         "anchors": [
           "Kaa the Rock Python",
           "thirty feet of his body"
         ]
       },
       "Rikki-tikki-tavi": {
-        "description": "Small mongoose with a weasel-like head, fur and tail, pink eyes and a restless pink nose; not a cat.",
+        "description": "A small mongoose with a weasel-like head, fur and tail, pink eyes and a restless pink nose.",
         "anchors": [
           "He was a mongoose",
           "His eyes and the end of his restless nose were pink"
         ]
       },
       "Kotick": {
-        "description": "The white seal, with seal anatomy; distinct from the brown bears and forest mammals of the separate Mowgli stories.",
+        "description": "The white seal.",
         "anchors": [
           "Kotick, the White Seal"
         ]
@@ -586,7 +586,7 @@ self.PAINTED_ART = {
     },
     "the-necklace": {
       "Mathilde": {
-        "description": "Initially a young woman dressed exquisitely for the ball. After ten years of labour, older-looking with disordered hair, worn skirts and reddened working hands; keep the same underlying face.",
+        "description": "A young woman dressed exquisitely for the ball. After ten years of hard labour she looks older, with untidy hair, worn skirts and reddened working hands.",
         "anchors": [
           "frowsy hair, skirts askew and red hands"
         ]
@@ -594,7 +594,7 @@ self.PAINTED_ART = {
     },
     "richard-iii": {
       "Richard": {
-        "description": "The play portrays a disabled king with an impaired gait and physical asymmetry. Portray disability respectfully; costume and actions communicate ambition without making disability itself a sign of evil.",
+        "description": "The play presents a disabled king with an uneven gait and physical asymmetry.",
         "anchors": [
           "Deformed, unfinished",
           "lamely and unfashionable"
@@ -603,7 +603,7 @@ self.PAINTED_ART = {
     },
     "la-belle-dame-sans-merci": {
       "The fairy lady": {
-        "description": "Long hair, light-footed movement and wild eyes; hair and eye colours are not specified in these lines.",
+        "description": "Long hair, light-footed movement and wild eyes.",
         "anchors": [
           "Her hair was long, her foot was light",
           "her eyes were wild"
@@ -612,7 +612,7 @@ self.PAINTED_ART = {
     },
     "doctor-faustus": {
       "Mephistopheles": {
-        "description": "After the first summoning, returns disguised as an old Franciscan friar, as Faustus requests. Use an elderly human appearance and Franciscan habit through their conversations; the initial frightening form is not the continuing disguise.",
+        "description": "After first appearing in a frightening form, he returns disguised as an old Franciscan friar, as Faustus asks.",
         "anchors": [
           "Go, and return an old Franciscan friar",
           "Re-enter MEPHISTOPHILIS like a Franciscan friar"
@@ -629,7 +629,7 @@ self.PAINTED_ART = {
     },
     "vanity-fair": {
       "Becky Sharp": {
-        "description": "Small, slight, pale, sandy-haired and green-eyed. Preserve sandy blonde hair rather than dark hair throughout her social rise.",
+        "description": "Small, slight and pale, with sandy hair and green eyes.",
         "anchors": [
           "pale, sandy-haired",
           "green eyes"
@@ -658,7 +658,7 @@ self.PAINTED_ART = {
     },
     "the-canterbury-tales": {
       "The Knight": {
-        "description": "Plain coarse fustian tunic stained by mail; modest travelling clothes, rather than a bright white crusader tabard.",
+        "description": "A plain, coarse fustian tunic stained by his chain mail; modest travelling clothes.",
         "anchors": [
           "Of fustian he"
         ]
@@ -680,13 +680,13 @@ self.PAINTED_ART = {
         ]
       },
       "The Pardoner": {
-        "description": "Thin shoulder-length wax-yellow hair, smooth beardless face, glaring eyes; medieval cap with a Veronica badge, without an enveloping hood.",
+        "description": "Thin, shoulder-length, wax-yellow hair, a smooth beardless face and glaring eyes, under a cap with a Veronica badge.",
         "anchors": [
           "yelow as wex"
         ]
       },
       "Harry Bailly": {
-        "description": "Large man with prominent eyes; keep his welcoming innkeeper role distinct from the pilgrims.",
+        "description": "A large man with prominent eyes; the welcoming innkeeper who hosts the pilgrims.",
         "anchors": [
           "eyen stepe"
         ]
@@ -694,14 +694,14 @@ self.PAINTED_ART = {
     },
     "heart-of-darkness": {
       "Marlow": {
-        "description": "Sunken cheeks, a sallow/yellow complexion and an ascetic aspect at the Thames framing scene. Preserve a lean, observant sailor rather than a muscular adventure hero; hair and beard designs are artistic choices.",
+        "description": "Sunken cheeks, a sallow complexion and an ascetic look; a lean, observant sailor.",
         "anchors": [
           "sunken cheeks, a yellow complexion",
           "an ascetic aspect"
         ]
       },
       "Kurtz": {
-        "description": "Impressively bald and severely wasted during illness, not a solid healthy figure with crown hair. Keep his body clothed and depict illness without graphic injury. The seven-feet-long impression is not an exact measured height.",
+        "description": "Strikingly bald and severely wasted by illness.",
         "anchors": [
           "impressively bald",
           "he had withered"
@@ -710,7 +710,7 @@ self.PAINTED_ART = {
     },
     "robinson-crusoe": {
       "Friday": {
-        "description": "Long straight black hair, a tawny or olive-brown complexion, round face and lively eyes. Do not replace the described straight hair with tightly curled hair or infer a modern racial identity from period comparisons.",
+        "description": "Long straight black hair, a tawny olive-brown complexion, a round face and lively eyes.",
         "anchors": [
           "His hair was long and black",
           "dun olive-colour",
@@ -737,14 +737,14 @@ self.PAINTED_ART = {
     },
     "moll-flanders": {
       "Moll": {
-        "description": "Her appearance must age through her life. At transportation she is in her sixty-first year, and by the final return to England she is nearly seventy; the late thief, prisoner and memoir narrator are not a twenty-year-old bride.",
+        "description": "She ages across her life: in her sixty-first year when she is transported, and nearly seventy when she returns to England.",
         "anchors": [
           "sixty-first year of my age",
           "almost seventy years of age"
         ]
       },
       "The Lancashire husband": {
-        "description": "Aging partner: at their late return he is sixty-eight. Keep his recognizable earlier face while visibly aging him for the later prison, transportation and prosperity scenes.",
+        "description": "He ages alongside Moll and is sixty-eight when they finally return.",
         "anchors": [
           "husband sixty-eight"
         ]
@@ -752,7 +752,7 @@ self.PAINTED_ART = {
     },
     "the-pilgrim-s-progress": {
       "Apollyon": {
-        "description": "A composite allegorical monster with fish-like scales, dragon wings, bear-like feet, a lion-like mouth and fire and smoke from the belly. Do not substitute a generic human knight with horns.",
+        "description": "An allegorical monster with fish-like scales, dragon wings, bear-like feet and a lion-like mouth, breathing fire and smoke from his belly.",
         "anchors": [
           "scales, like a fish",
           "wings like a dragon",
@@ -763,13 +763,13 @@ self.PAINTED_ART = {
     },
     "a-passage-to-india": {
       "Cyril Fielding": {
-        "description": "Over forty when he arrived in India, so the educator is a mature man distinct from younger Ronny. Exact hair colour, complexion and numeric height are artistic interpretation.",
+        "description": "Over forty when he arrived in India, a mature educator.",
         "anchors": [
           "He was over forty"
         ]
       },
       "Ronny Heaslop": {
-        "description": "A civilian city magistrate, not an army officer. Use period civilian official clothing; gold military medals and a military uniform are not supported by his role. Additional physical attributes are artistic choices.",
+        "description": "A civilian city magistrate, not an army officer, in civilian official dress.",
         "anchors": [
           "City Magistrate",
           "name is Mr. Heaslop"
@@ -778,14 +778,14 @@ self.PAINTED_ART = {
     },
     "sense-and-sensibility": {
       "Elinor Dashwood": {
-        "description": "Delicate complexion, regular features and a pleasing figure. Marianne is taller; hair colour and numerical heights are not supplied here.",
+        "description": "A delicate complexion, regular features and a pleasing figure; Marianne is the taller sister.",
         "anchors": [
           "Miss Dashwood had a delicate complexion, regular features",
           "advantage of height"
         ]
       },
       "Marianne Dashwood": {
-        "description": "Taller than Elinor, with a brown, bright complexion and very dark expressive eyes. Preserve the author-described complexion without assigning a modern ethnic identity. Hair colour is an artistic choice.",
+        "description": "Taller than Elinor, with a bright brown complexion and very dark, expressive eyes.",
         "anchors": [
           "Her skin was very brown",
           "eyes, which were very dark",
@@ -793,14 +793,14 @@ self.PAINTED_ART = {
         ]
       },
       "Edward Ferrars": {
-        "description": "Not conventionally handsome; shy, reserved manners. Use an unassuming face rather than a polished romantic celebrity design. Hair and eye colour are unspecified in this passage.",
+        "description": "Not conventionally handsome, with shy, reserved manners.",
         "anchors": [
           "He was not handsome",
           "too diffident"
         ]
       },
       "Colonel Brandon": {
-        "description": "Older than thirty-five, with a sensible rather than conventionally handsome face and gentlemanly bearing. Mature, not an elderly grandfather.",
+        "description": "Past thirty-five, with a sensible rather than conventionally handsome face and a gentlemanly bearing.",
         "anchors": [
           "wrong side of five and thirty",
           "his countenance was sensible"
@@ -809,7 +809,7 @@ self.PAINTED_ART = {
     },
     "romeo-and-juliet": {
       "Juliet": {
-        "description": "Nearly fourteen, explicitly not yet fourteen in the early scenes. Depict a young teenager in modest period clothes, with no adult glamour or sexualised styling. Hair colour and exact height are not specified here.",
+        "description": "Not yet fourteen when the play begins.",
         "anchors": [
           "She hath not seen the change of fourteen years"
         ]
@@ -817,7 +817,7 @@ self.PAINTED_ART = {
     },
     "king-lear": {
       "Lear": {
-        "description": "Describes himself as eighty years old and upward; an elderly king whose physical frailty becomes visible during exposure. Hair colour is an artistic choice.",
+        "description": "In his own words, eighty years and upward; an elderly king whose frailty shows during the storm.",
         "anchors": [
           "Fourscore and upward"
         ]
@@ -825,19 +825,19 @@ self.PAINTED_ART = {
     },
     "goblin-market": {
       "Laura": {
-        "description": "Golden-haired; her golden curl pays for fruit. Later craving causes visible decline. Exact age, height and eye colour are unspecified.",
+        "description": "Golden-haired; she pays for the fruit with a golden curl, and her craving leaves her visibly weakened.",
         "anchors": [
           "golden curl"
         ]
       },
       "Lizzie": {
-        "description": "Golden-haired like her sister, as the poem places golden heads together. Distinguish her face, tied-back hair and blue clothes from Laura without changing the supplied hair colour.",
+        "description": "Golden-haired like her sister.",
         "anchors": [
           "Golden head by golden head"
         ]
       },
       "The goblins": {
-        "description": "Animal-like merchant figures include a cat-faced one, a tail-bearing one, rat-like movement, snail-like crawling and a furry wombat-like prowler. Vary their animal traits rather than make every seller a human elf.",
+        "description": "Animal-like merchants: one cat-faced, one with a tail, others moving like rats or crawling like snails, and a furry, wombat-like prowler.",
         "anchors": [
           "cat's face",
           "wombat"
@@ -846,7 +846,7 @@ self.PAINTED_ART = {
     },
     "david-copperfield": {
       "Uriah Heep": {
-        "description": "Introduced as a red-haired youth of fifteen who looks much older, with close-cropped red hair, barely visible eyebrows, no eyelashes, red-brown eyes, high shoulders and a bony frame, a long thin hand, black clothes buttoned to the throat and a white neckcloth. He later ages into adulthood; never a grey-haired old man.",
+        "description": "A red-haired youth of fifteen who looks much older: close-cropped red hair, barely visible eyebrows, no eyelashes, red-brown eyes, high shoulders, a bony frame and long thin hands, in black clothes buttoned to the throat with a white neckcloth.",
         "anchors": [
           "a youth of fifteen",
           "hair was cropped as close",
@@ -859,14 +859,14 @@ self.PAINTED_ART = {
     },
     "middlemarch": {
       "Dorothea Brooke": {
-        "description": "Dark-brown hair simply parted and coiled or braided, with restrained dress; preserve her dignified bearing. Exact height and eye colour are not supplied by these anchors.",
+        "description": "Dark-brown hair simply parted and coiled or braided, restrained dress and a dignified bearing.",
         "anchors": [
           "dark-brown hair parted over her brow",
           "coiled massively behind"
         ]
       },
       "Casaubon": {
-        "description": "Iron-gray hair, deep eye-sockets, a spare form and pale complexion. An older scholar rather than a white-haired elderly grandfather; exact height is unspecified.",
+        "description": "An older scholar with iron-grey hair, deep eye sockets, a spare frame and a pale complexion.",
         "anchors": [
           "iron-gray hair",
           "deep eye-sockets",
@@ -877,7 +877,7 @@ self.PAINTED_ART = {
     },
     "bleak-house": {
       "Esther Summerson": {
-        "description": "Her face is markedly changed after her severe illness, as she recognises when she looks in a mirror. For later scenes, use subtle healed facial marks while keeping her recognisable; the exact scar pattern is an artistic interpretation, not specified by this passage.",
+        "description": "After a severe illness her face is marked and changed, as she sees when she looks in a mirror.",
         "anchors": [
           "I was very much changed",
           "my face was so strange to me"
@@ -886,7 +886,7 @@ self.PAINTED_ART = {
     },
     "tess-of-the-d-urbervilles": {
       "Alec d'Urberville": {
-        "description": "Tall young man, introduced as no more than twenty-three or twenty-four, with an almost swarthy complexion, full red lips and a well-groomed black moustache with curled points. This passage supplies no modern racial label or head-hair colour.",
+        "description": "A tall young man of twenty-three or twenty-four, with an almost swarthy complexion, full red lips and a well-groomed black moustache with curled points.",
         "anchors": [
           "tall young man",
           "almost swarthy complexion",
@@ -897,7 +897,7 @@ self.PAINTED_ART = {
     },
     "seize-the-day": {
       "Tommy Wilhelm": {
-        "description": "In his middle forties, large and blond, with big shoulders and a heavy strong back. His expressive face can seem boyish, but he is not a slight dark-haired man in his twenties. Opening original-publication excerpt supplies these traits.",
+        "description": "In his mid-forties, large and blond, with big shoulders and a heavy, strong back; his expressive face can still seem boyish.",
         "anchors": [
           "in his middle forties, large and blond, with big shoulders"
         ]
@@ -905,14 +905,14 @@ self.PAINTED_ART = {
     },
     "a-christmas-carol": {
       "Ebenezer Scrooge": {
-        "description": "Old features, pointed nose, shrivelled cheeks, red eyes and thin cold-blued lips in the opening winter scene. Old and spare, with an expressive face rather than a corpulent merchant; warmer complexion after the change. Exact height and hair style are artistic choices.",
+        "description": "Old and spare, with a pointed nose, shrivelled cheeks, red eyes and thin, cold-blue lips; his face warms after his change of heart.",
         "anchors": [
           "his old features, nipped his pointed nose",
           "his eyes red, his thin lips blue"
         ]
       },
       "Tiny Tim": {
-        "description": "Small child with a little crutch and limbs supported by an iron frame. Disability is depicted respectfully, without invented amputation or visible injuries.",
+        "description": "A small child with a little crutch, his limbs supported by an iron frame.",
         "anchors": [
           "he bore a little crutch",
           "his limbs supported by an iron frame"
@@ -921,13 +921,13 @@ self.PAINTED_ART = {
     },
     "hard-times": {
       "Sissy": {
-        "description": "Dark-eyed and dark-haired as a child, later grows into a young woman. Retain recognizable features as she ages; do not infer an ethnic identity from hair/eye colour.",
+        "description": "Dark-eyed and dark-haired as a child; she grows into a young woman.",
         "anchors": [
           "the girl was so dark-eyed and dark-haired"
         ]
       },
       "Bounderby": {
-        "description": "Large inflated-looking man, conspicuously different from the younger Tom and Harthouse. His boasting is a character action, not a race or class caricature.",
+        "description": "A large, inflated-looking, boastful man.",
         "anchors": [
           "inflated like a balloon"
         ]
@@ -935,7 +935,7 @@ self.PAINTED_ART = {
     },
     "persuasion": {
       "Anne Elliot": {
-        "description": "Twenty-seven during the main story, nineteen in the remembered rejected engagement. Slender form, delicate features and mild dark eyes; exact hair colour is an artistic choice.",
+        "description": "Twenty-seven in the main story and nineteen in the remembered broken engagement; slender, with delicate features and mild dark eyes.",
         "anchors": [
           "Anne, at seven-and-twenty",
           "Anne’s slender form",
@@ -945,13 +945,13 @@ self.PAINTED_ART = {
     },
     "strange-case-of-dr-jekyll-and-mr-hyde": {
       "Dr. Jekyll": {
-        "description": "Large, well-made, smooth-faced man of fifty. Preserve mature clean-shaven doctor identity, distinct from smaller Hyde; hair colour and exact height are artistic choices.",
+        "description": "A large, well-made, smooth-faced, clean-shaven man of fifty.",
         "anchors": [
           "a large, well-made, smooth-faced man of fifty"
         ]
       },
       "Mr. Hyde": {
-        "description": "Pale and notably small; the observers feel an unnamed deformity without identifying a specific malformation. Human anatomy: no horns, fangs, monstrous animal body, invented diagnostic deformity or racial caricature.",
+        "description": "Pale and notably small; people who meet him sense a deformity they cannot name.",
         "anchors": [
           "Mr. Hyde was pale and dwarfish",
           "without any nameable malformation"
@@ -960,14 +960,14 @@ self.PAINTED_ART = {
     },
     "things-fall-apart": {
       "Okonkwo": {
-        "description": "Tall and powerfully built, dense eyebrows and a broad nose. Depict a natural, individual Igbo man, with no caricature or invented numeric height. Source is a publisher excerpt, not a fresh full-novel audit.",
+        "description": "Tall and powerfully built, with dense eyebrows and a broad nose.",
         "anchors": [
           "He was tall and huge",
           "bushy eyebrows and wide nose"
         ]
       },
       "Unoka": {
-        "description": "Tall but very thin, slightly stooped. He is deceased during the main action: appearance belongs only to an explicitly marked memory, never a living reunion.",
+        "description": "Okonkwo's father: tall but very thin and slightly stooped. He has died before the main story and appears only in memories.",
         "anchors": [
           "tall but very thin",
           "slight stoop"
@@ -976,13 +976,13 @@ self.PAINTED_ART = {
     },
     "kidnapped": {
       "David Balfour": {
-        "description": "Seventeen at the beginning; a youthful Scottish heir, modestly dressed, not a middle-aged adventurer. Hair/eye colours and numeric height are artistic choices.",
+        "description": "A youthful Scottish heir of seventeen, modestly dressed.",
         "anchors": [
           "a lad of seventeen years of age"
         ]
       },
       "Alan Breck": {
-        "description": "Smallish but well-built and nimble, face sun-darkened, freckled and pitted from smallpox; unusually light eyes without an asserted exact eye colour. Follow the narrator description rather than the foreword historical witness calling another appearance tall. In the novel he wears a blue French-style coat with silver buttons and silver lace, a red waistcoat and black plush breeches; a tartan kilt is not his stated outfit.",
+        "description": "Smallish but well built and nimble, his face sun-darkened, freckled and pitted from smallpox, with unusually light eyes. He wears a blue French-style coat with silver buttons and lace, a red waistcoat and black plush breeches.",
         "anchors": [
           "He was smallish in stature",
           "sunburnt very dark, and heavily freckled",
@@ -992,7 +992,7 @@ self.PAINTED_ART = {
         ]
       },
       "Mr Rankeillor": {
-        "description": "Kindly, shrewd and ruddy, with a well-powdered wig and spectacles. Keep him visually distinct from the miserly uncle Ebenezer.",
+        "description": "Kindly, shrewd and ruddy, with a well-powdered wig and spectacles.",
         "anchors": [
           "shrewd, ruddy, kindly, consequential man",
           "well-powdered wig and spectacles"
@@ -1001,13 +1001,13 @@ self.PAINTED_ART = {
     },
     "romola": {
       "Romola": {
-        "description": "Golden hair, distinguishable from Tessa. Florentine Renaissance scholar daughter, with remaining eye/skin details as artistic choices.",
+        "description": "Golden-haired; a Florentine scholar's daughter in the Renaissance.",
         "anchors": [
           "her golden hair"
         ]
       },
       "Tito": {
-        "description": "Long dark eyes and an attractive youthful face. Greek newcomer in Renaissance Florence; nationality does not by itself establish a modern race label or exact complexion.",
+        "description": "Long dark eyes and an attractive, youthful face; a Greek newcomer in Renaissance Florence.",
         "anchors": [
           "Tito, who had stood transfixed, with his long dark eyes"
         ]
@@ -1015,7 +1015,7 @@ self.PAINTED_ART = {
     },
     "the-tenant-of-wildfell-hall": {
       "Helen": {
-        "description": "Tall, lady-like figure, raven-black hair in long glossy ringlets, clear pale complexion, long black lashes and large luminous dark eyes. Same face through earlier marriage and later guarded life, no ethnicity inferred.",
+        "description": "A tall, ladylike figure with raven-black hair in long glossy ringlets, a clear pale complexion, long black lashes and large, luminous dark eyes.",
         "anchors": [
           "a tall, lady-like figure",
           "Her hair was raven black",
@@ -1024,14 +1024,14 @@ self.PAINTED_ART = {
         ]
       },
       "Little Arthur": {
-        "description": "About five in opening encounters, younger in early memories. The infancy portrait has tiny features, large blue eyes and light-brown curls; retain a recognizable child distinct from adult Huntingdon.",
+        "description": "About five when the story opens; as a baby he had large blue eyes and light-brown curls.",
         "anchors": [
           "tiny features and large blue eyes",
           "light brown curls"
         ]
       },
       "Arthur Huntingdon": {
-        "description": "Abundant wavy chestnut curls, reddish whiskers, bright blue eyes and warmly tinted cheeks in the hidden portrait of the youthful adult husband. Keep distinct from Gilbert and Frederick without an exaggerated villain caricature.",
+        "description": "Abundant wavy chestnut curls, reddish whiskers, bright blue eyes and warmly tinted cheeks in his youth.",
         "anchors": [
           "bright blue eyes",
           "reddish whiskers",
@@ -1041,13 +1041,13 @@ self.PAINTED_ART = {
     },
     "agnes-grey": {
       "Agnes": {
-        "description": "Above eighteen when she argues for the first governess position. Remains a young adult, with face/hair/eye palette artistic rather than a claimed numeric portrait.",
+        "description": "Just over eighteen when she takes her first post as a governess.",
         "anchors": [
           "I am above eighteen"
         ]
       },
       "Rosalie Murray": {
-        "description": "About sixteen when Agnes first arrives, grows toward eighteen at coming out and later marriage. Keep same youthful face; modest period dress throughout.",
+        "description": "About sixteen when Agnes arrives, nearly eighteen at her coming-out and marriage.",
         "anchors": [
           "Rosalie, was about sixteen when I came",
           "At eighteen, Miss Murray"
@@ -1056,7 +1056,7 @@ self.PAINTED_ART = {
     },
     "the-professor": {
       "Frances Henri": {
-        "description": "Brown eyes, fair fine skin and delicate form, directly connected to Frances in the narrator description. About nineteen in teaching/English-learning scenes; no unsupported hair colour or exact height.",
+        "description": "Brown eyes, fair fine skin and a delicate frame; about nineteen when she is learning English.",
         "anchors": [
           "Frances’ mental points",
           "the clearness of her brown eyes",
@@ -1067,28 +1067,28 @@ self.PAINTED_ART = {
     },
     "daisy-miller": {
       "Winterbourne": {
-        "description": "About twenty-seven, with a mustache he repeatedly curls. Hair and eye colours are artistic choices.",
+        "description": "About twenty-seven, with a moustache he keeps curling.",
         "anchors": [
           "twenty-seven",
           "curling his mustache"
         ]
       },
       "Mrs Costello": {
-        "description": "Older aunt with long pale face, high nose and striking white hair in puffs and rouleaux over her head. Distinct from Daisy mother and other expatriate women.",
+        "description": "An older aunt with a long pale face, a high nose and striking white hair in puffs and rolls.",
         "anchors": [
           "a long, pale face, a high nose",
           "very striking white hair"
         ]
       },
       "Giovanelli": {
-        "description": "Small handsome Italian gentleman with mustaches, poised hat, cane, and a monocle and buttonhole nosegay in the public encounter. Distinct from Winterbourne.",
+        "description": "A small, handsome Italian gentleman with a moustache, a jaunty hat, a cane, a monocle and a buttonhole posy.",
         "anchors": [
           "a little man",
           "curled his mustaches"
         ]
       },
       "Mrs Miller": {
-        "description": "Small, spare mother with large forehead and thin frizzled hair; not the aunt with elaborate white hair.",
+        "description": "Daisy's small, spare mother, with a large forehead and thin, frizzled hair.",
         "anchors": [
           "small, spare",
           "thin, much frizzled hair"
@@ -1097,13 +1097,13 @@ self.PAINTED_ART = {
     },
     "the-trial": {
       "Josef K": {
-        "description": "Thirty at the opening arrest and approaching his next birthday at the ending. A mature young bank official with the same identity throughout; hair colour and exact height are artistic choices.",
+        "description": "A young bank official, thirty at his arrest and nearly thirty-one at the end.",
         "anchors": [
           "on his thirtieth birthday"
         ]
       },
       "Leni": {
-        "description": "Large black eyes and a round face with pale rounded cheeks. A small flap of skin connects the middle and ring fingers of her right hand; depict subtly and respectfully if visible, without inventing a diagnosis or monster anatomy.",
+        "description": "Large black eyes and a round face with pale, rounded cheeks; a small web of skin joins two fingers of her right hand.",
         "anchors": [
           "Two large, black eyes",
           "a round face",
@@ -1127,7 +1127,7 @@ self.PAINTED_ART = {
         ]
       },
       "Bassett": {
-        "description": "Young shortish gardener, little brown moustache and sharp brown eyes; left foot wounded in the war, distinct from handsome Uncle Oscar.",
+        "description": "A young, shortish gardener with a little brown moustache and sharp brown eyes; his left foot was wounded in the war.",
         "anchors": [
           "young gardener",
           "little brown moustache"
@@ -1136,7 +1136,7 @@ self.PAINTED_ART = {
     },
     "the-importance-of-being-earnest": {
       "Jack Worthing": {
-        "description": "Twenty-nine in interview, blue eyes commented on by Gwendolen; actually Algernon elder brother. Additional physical appearance artistic.",
+        "description": "Twenty-nine, with blue eyes that Gwendolen admires; he turns out to be Algernon's elder brother.",
         "anchors": [
           "blue eyes",
           "Twenty-nine"
@@ -1196,7 +1196,7 @@ self.PAINTED_ART = {
         ]
       },
       "Napoleon": {
-        "description": "Large Berkshire boar, visually distinct from Snowball and smaller Squealer.",
+        "description": "A large Berkshire boar.",
         "anchors": [
           "large, rather fierce-looking Berkshire boar"
         ]
@@ -1216,7 +1216,7 @@ self.PAINTED_ART = {
         ]
       },
       "Benjamin": {
-        "description": "Oldest farm animal, donkey rather than horse; sceptical observer. Unspecified coat chosen consistently.",
+        "description": "The oldest animal on the farm, a donkey and a sceptical observer.",
         "anchors": [
           "Benjamin, the donkey",
           "oldest animal"
@@ -1225,7 +1225,7 @@ self.PAINTED_ART = {
     },
     "twelfth-night": {
       "Olivia": {
-        "description": "Grey eyes in her own playful inventory. Other colouring artistic; distinguish from Viola.",
+        "description": "Grey eyes, as she lists in her own playful inventory.",
         "anchors": [
           "two grey eyes"
         ]
@@ -1242,13 +1242,13 @@ self.PAINTED_ART = {
     },
     "as-you-like-it": {
       "Rosalind": {
-        "description": "More than common tall in her own description; same face in Ganymede disguise. No numeric height assigned.",
+        "description": "Taller than most women, in her own words; she keeps the same face in her disguise as Ganymede.",
         "anchors": [
           "more than common tall"
         ]
       },
       "Phoebe": {
-        "description": "Black silky hair, black eyes, dark eyebrows and pale cream cheek in Rosalind description. Literary colouring is not a modern race label.",
+        "description": "Black silky hair, black eyes, dark eyebrows and pale cream cheeks, in Rosalind's description.",
         "anchors": [
           "black silk hair",
           "mine eyes were black and my hair black"
@@ -1257,7 +1257,7 @@ self.PAINTED_ART = {
     },
     "antony-and-cleopatra": {
       "Antony": {
-        "description": "Mature Roman leader with grizzled head in his own words; same face through public and private scenes. Exact numeric age otherwise not claimed.",
+        "description": "A mature Roman leader, grizzled in his own words.",
         "anchors": [
           "this grizzled head"
         ]
@@ -1265,7 +1265,7 @@ self.PAINTED_ART = {
     },
     "the-winter-s-tale": {
       "Hermione": {
-        "description": "Adult queen at first, same recognizable woman sixteen years older in statue/reunion; Leontes remarks the wrinkles of time. Perdita is an infant then sixteen-year-old daughter, not the same-aged queen.",
+        "description": "A queen who returns sixteen years later as the same woman, now lined with age.",
         "anchors": [
           "so much wrinkled"
         ]
@@ -1273,7 +1273,7 @@ self.PAINTED_ART = {
     },
     "the-white-devil": {
       "Zanche": {
-        "description": "Adult woman described as a Moor and servant to Vittoria in dramatis personae; natural dignified portrait without racial caricature or moral coding. Exact modern ancestry and complexion remain artistic.",
+        "description": "A Moorish woman in service to Vittoria.",
         "anchors": [
           "Zanche, a Moor, Servant to Vittoria"
         ]
@@ -1290,20 +1290,20 @@ self.PAINTED_ART = {
     },
     "pamela": {
       "Pamela": {
-        "description": "Fifteen at beginning, modest youthful servant with same face and complexion later in finer clothing. No sexualized or adult glamour styling.",
+        "description": "Fifteen at the start, a modest young servant, later seen in finer clothes.",
         "anchors": [
           "fifteen last February"
         ]
       },
       "Mrs Jewkes": {
-        "description": "About forty, short stout broad-faced keeper, strong broad hands and grey eyes. Pamela hostile description reflects distress; keep a natural human portrayal without grotesque insult or body-size-as-evil symbolism.",
+        "description": "About forty, a short, stout, broad-faced housekeeper with strong broad hands and grey eyes.",
         "anchors": [
           "broad, squat",
           "about forty years old"
         ]
       },
       "Pamela's parents": {
-        "description": "Poor rural older parents whose grey hair is repeatedly mentioned. Additional physical details artistic.",
+        "description": "Poor rural parents whose grey hair is often mentioned.",
         "anchors": [
           "grey hairs"
         ]
@@ -1311,14 +1311,14 @@ self.PAINTED_ART = {
     },
     "joseph-andrews": {
       "Joseph": {
-        "description": "In twenty-first year, upper middle stature with broad strong shoulders, nut-brown ringlets down back, high forehead and dark eyes.",
+        "description": "In his twenty-first year, a little above middle height, with broad strong shoulders, nut-brown ringlets down his back, a high forehead and dark eyes.",
         "anchors": [
           "nut-brown colour",
           "his eyes dark"
         ]
       },
       "Parson Adams": {
-        "description": "About fifty, learned and generous clergyman in worn practical clothes; other physical details artistic.",
+        "description": "About fifty, a learned and generous clergyman in worn, practical clothes.",
         "anchors": [
           "at the age of fifty"
         ]
@@ -1331,7 +1331,7 @@ self.PAINTED_ART = {
         ]
       },
       "Mrs Slipslop": {
-        "description": "Short stout adult woman with naturally ruddy face, larger nose and small eyes. Do not adopt narrator dehumanizing comparisons.",
+        "description": "A short, stout woman with a naturally ruddy face, a large nose and small eyes.",
         "anchors": [
           "very short",
           "corpulent in body"
@@ -1340,7 +1340,7 @@ self.PAINTED_ART = {
     },
     "the-vicar-of-wakefield": {
       "Olivia": {
-        "description": "About eighteen at initial portrait, lively and commanding bearing; other coloring artistic. Distinct from younger Sophia.",
+        "description": "About eighteen, lively and commanding; older than her sister Sophia.",
         "anchors": [
           "Olivia, now about eighteen"
         ]
@@ -1348,7 +1348,7 @@ self.PAINTED_ART = {
     },
     "christabel": {
       "Geraldine": {
-        "description": "Tall beautiful adult stranger in silken white robe, jewels tangled in hair. The poem leaves the frightening bodily secret undefined; preserve concealment rather than invent anatomy.",
+        "description": "A tall, beautiful stranger in a silken white robe, with jewels tangled in her hair. The poem keeps her frightening secret hidden.",
         "anchors": [
           "silken robe of white",
           "gems entangled in her hair"

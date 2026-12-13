@@ -3382,7 +3382,7 @@ window.STORIES = [
     "question": "What is the central bargain?",
     "answer": "Twenty-four years of supernatural service in exchange for Faustus's soul.",
     "source": 3,
-    "note": "Composition is disputed; the supplied notes use c. 1592. A-text published 1604 and B-text 1616.",
+    "note": "Composition date is disputed (often given as c. 1592). The A-text was published in 1604 and the B-text in 1616.",
     "quotes": [
       {
         "text": "Was this the face that launch'd a thousand ships",
@@ -9484,7 +9484,7 @@ window.STORIES = [
     "question": "Why does Adam eat the fruit?",
     "answer": "He knowingly follows Eve, unable to bear separation from her; his choice remains disobedience.",
     "source": 1,
-    "note": "Combines the accounts in Literature Part 1 and Literature part 3. Ten books in 1667; twelve in 1674.",
+    "note": "First published in ten books in 1667, then in twelve books in 1674.",
     "quotes": [
       {
         "text": "The mind is its own place",
@@ -21712,7 +21712,7 @@ window.STORIES = [
     "question": "What makes Agnes's position especially difficult?",
     "answer": "She is responsible for children without receiving the authority or parental support needed to guide them, and is treated as socially inferior despite her education.",
     "source": "https://www.gutenberg.org/ebooks/767",
-    "note": "Published in 1847 under the name Acton Bell. The book is by Anne Brontë; some supplied notes wrongly place Agnes Grey among Emily's works.",
+    "note": "Published in 1847 under the name Acton Bell. The book is by Anne Brontë, though it is sometimes wrongly listed among Emily's works.",
     "quotes": [
       {
         "text": "All true histories contain instruction;",
@@ -33053,7 +33053,7 @@ window.STORIES = [
     "question": "Why can April be cruel in this poem?",
     "answer": "Renewal awakens memories and desires that expose the pain of a spiritually exhausted world.",
     "source": 1,
-    "note": "A five-part collage, not a continuous character plot. Includes the separate April note in Literature part 3; figures pictured together are thematic, not necessarily meeting.",
+    "note": "A five-part collage rather than a continuous plot. Figures shown together are linked by theme and do not necessarily meet.",
     "quotes": [
       {
         "text": "April is the cruellest month,",
