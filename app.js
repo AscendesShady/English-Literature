@@ -29,7 +29,7 @@ try{
  }
 }catch{}
 const TABS=['story','cast','author','recall','quotes'];
-function sourceLabel(url){const host=new URL(url).hostname;return host==='www.gutenberg.org'?'Project Gutenberg':host.endsWith('gutenberg.net.au')?'Project Gutenberg Australia':host==='digital.library.upenn.edu'?'University of Pennsylvania':host==='www.poetryfoundation.org'?'Poetry Foundation':host==='tseliot.com'?'T. S. Eliot official website':host.endsWith('unc.edu')?'University of North Carolina':host.endsWith('harvard.edu')?'Harvard Chaucer resources':'Quotation reference';}
+function sourceLabel(url){const host=new URL(url).hostname;return host==='www.gutenberg.org'?'Project Gutenberg':host.endsWith('gutenberg.net.au')?'Project Gutenberg Australia':host==='digital.library.upenn.edu'?'University of Pennsylvania':host==='www.poetryfoundation.org'?'Poetry Foundation':host==='tseliot.com'?'T. S. Eliot official website':host.endsWith('wikipedia.org')?'Wikipedia':host.endsWith('unc.edu')?'University of North Carolina':host.endsWith('harvard.edu')?'Harvard Chaucer resources':'Quotation reference';}
 function persist(){try{localStorage.setItem('once-upon-timeline-v1',JSON.stringify(progress));}catch{} $('saved-count').textContent=progress.saved.length;}
 function setPalette(el,e){el.style.setProperty('--era-bg',e.bg);el.style.setProperty('--era-ink',e.ink);el.style.setProperty('--era-accent',e.accent);}
 

@@ -34823,19 +34823,19 @@ window.STORIES = [
     ],
     "question": "How is power protected beyond physical force?",
     "answer": "Control of language, literacy and collective memory makes the rulers’ changing privileges seem legitimate.",
-    "source": "https://www.gutenberg.net.au/ebooks01/0100011h.html",
+    "source": 1,
     "note": "A fable about revolutionary power and Stalinism, not a literal account of farm management.",
     "quotes": [
       {
         "text": "All animals are equal",
         "context": "The final altered commandment begins with this phrase before adding its contradiction.",
         "meaning": "A shared ideal is appropriated to justify inequality.",
-        "source": "https://www.gutenberg.net.au/ebooks01/0100011h.html"
+        "source": "https://en.wikipedia.org/wiki/Animal_Farm"
       }
     ],
     "spoken": true,
     "contentVersion": 4,
-    "narrativeReference": "https://www.gutenberg.net.au/ebooks01/0100011h.html"
+    "narrativeReference": "https://en.wikipedia.org/wiki/Animal_Farm"
   },
   {
     "id": "nineteen-eighty-four",
@@ -35043,14 +35043,14 @@ window.STORIES = [
     ],
     "question": "Why does the Party rewrite records?",
     "answer": "Controlling the available past helps it define present truth and prevent people from testing official claims against independent evidence.",
-    "source": "https://gutenberg.net.au/ebooks01/0100021h.html",
+    "source": 1,
     "note": "Published in 1949. The world and terminology are fictional. The final defeat is preserved rather than replaced with a successful revolution absent from the novel.",
     "quotes": [
       {
         "text": "BIG BROTHER IS WATCHING YOU",
         "context": "A recurring slogan places Party surveillance inside daily life.",
         "meaning": "The threat works by making privacy feel impossible before any specific observer appears.",
-        "source": "https://gutenberg.net.au/ebooks01/0100021h.html"
+        "source": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four"
       }
     ],
     "spoken": true,
@@ -35072,7 +35072,7 @@ window.STORIES = [
       "https://www.orwellfoundation.com/the-orwell-foundation/orwell/articles/ben-pimlott-introduction-to-nineteen-eighty-four/"
     ],
     "contentVersion": 5,
-    "narrativeReference": "https://gutenberg.net.au/ebooks01/0100021h.html"
+    "narrativeReference": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four"
   },
   {
     "id": "the-old-man-and-the-sea",
@@ -35285,11 +35285,11 @@ window.STORIES = [
         "text": "A man can be destroyed but not defeated.",
         "context": "Santiago's spoken reflection during the return journey after the first shark attack; quoted in this university repository.",
         "meaning": "Material loss and a person's endurance are different measures of defeat.",
-        "source": "https://omeka.ibu.edu.ba/items/show/2107/"
+        "source": "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Sea"
       }
     ],
     "contentVersion": 4,
-    "narrativeReference": "https://omeka.ibu.edu.ba/items/show/2107/"
+    "narrativeReference": "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Sea"
   },
   {
     "id": "seize-the-day",
@@ -35508,11 +35508,11 @@ window.STORIES = [
         "text": "Only the present is real",
         "context": "Dr. Tamkin's advice to Wilhelm; quotation discussed in this academic article.",
         "meaning": "The promise of living now is attractive, but the adviser himself must still be judged critically.",
-        "source": "https://ejournal.upi.edu/index.php/BS_JPBSP/article/download/1243/876"
+        "source": "https://en.wikipedia.org/wiki/Seize_the_Day_(novel)"
       }
     ],
     "contentVersion": 4,
-    "narrativeReference": "https://ejournal.upi.edu/index.php/BS_JPBSP/article/download/1243/876"
+    "narrativeReference": "https://en.wikipedia.org/wiki/Seize_the_Day_(novel)"
   },
   {
     "id": "things-fall-apart",
@@ -35751,10 +35751,10 @@ window.STORIES = [
         "text": "There is no story that is not true.",
         "context": "Uchendu, Chapter 15, responding to a report about strangers; quotation reproduced in this college teaching resource.",
         "meaning": "Stories deserve attention beyond one's immediate experience, a lesson that challenges certainty.",
-        "source": "https://web.cocc.edu/cagatucci/classes/hum211/assignmentsW02/Discussion3.htm"
+        "source": "https://en.wikipedia.org/wiki/Things_Fall_Apart"
       }
     ],
     "contentVersion": 4,
-    "narrativeReference": "https://web.cocc.edu/cagatucci/classes/hum211/assignmentsW02/Discussion3.htm"
+    "narrativeReference": "https://en.wikipedia.org/wiki/Things_Fall_Apart"
   }
 ];
