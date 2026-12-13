@@ -1,4 +1,4 @@
-# Once Upon a Timeline
+# Classic Bites
 
 A static literature library and installable PWA with 158 works and 1896 story cards.
 
